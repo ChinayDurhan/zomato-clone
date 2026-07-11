@@ -32,7 +32,17 @@ zomato-clone/
 
 ## Screenshots
 
-(Add screenshots here)
+### Navbar
+
+![Home](screenshots/home.png)
+
+### Collections
+
+![Collections](screenshots/collections.png)
+
+### Footer
+
+![Footer](screenshots/footer.png)
 
 ## Future Improvements
 
@@ -41,7 +51,3 @@ zomato-clone/
 - Mobile-first responsiveness
 - Restaurant cards
 - Backend integration
-
-## Author
-
-Your Name
